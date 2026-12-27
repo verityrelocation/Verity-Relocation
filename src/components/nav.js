@@ -8,6 +8,7 @@ export default function Nav({ active }) {
   const links = [
     { href: "/how-it-works", label: "How it works" },
     { href: "/services", label: "Services" },
+    { href: "/washer-dryer-rental", label: "Washer & dryer rental" },
     { href: "/faq", label: "FAQ" },
     { href: "/contact", label: "Contact" },
   ];
@@ -20,7 +21,8 @@ export default function Nav({ active }) {
           <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 8, color: C.primary, letterSpacing: "0.18em", fontWeight: 500, marginTop: 1 }}>RELOCATION</div>
         </div>
       </Link>
-      <div className="nav-links" style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 14 }}>
+      <style>{`@media (min-width: 769px) and (max-width: 920px) { .nav-links { gap: 18px; } }`}</style>
+      <div className="nav-links" style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 14, whiteSpace: "nowrap" }}>
         {links.map((l) => (
           <Link key={l.href} href={l.href} style={{ color: active === l.href ? C.primary : C.ink, textDecoration: "none", fontWeight: active === l.href ? 500 : 400 }}>{l.label}</Link>
         ))}

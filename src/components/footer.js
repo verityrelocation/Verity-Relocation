@@ -21,6 +21,7 @@ export default function Footer() {
             <span style={{ color: C.muted, fontSize: 11, letterSpacing: "0.1em", fontWeight: 500 }}>COMPANY</span>
             <Link href="/how-it-works" style={{ color: "#9FE1CB", textDecoration: "none" }}>How it works</Link>
             <Link href="/services" style={{ color: "#9FE1CB", textDecoration: "none" }}>Services</Link>
+            <Link href="/washer-dryer-rental" style={{ color: "#9FE1CB", textDecoration: "none" }}>Washer &amp; dryer rental</Link>
             <Link href="/faq" style={{ color: "#9FE1CB", textDecoration: "none" }}>FAQ</Link>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>

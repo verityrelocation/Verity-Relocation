@@ -135,8 +135,8 @@ function ContactInfo() {
         </svg>
       ),
       label: "Phone",
-      value: "(919) 364-3531",
-      href: "tel:+19193643531",
+      value: "(919) 208-8575",
+      href: "tel:+19192088575",
     },
     {
       icon: (
