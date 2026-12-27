@@ -90,6 +90,7 @@ function ContactForm() {
           <label style={labelStyle}>I'm interested in</label>
           <select name="service" value={form.service} onChange={handleChange} style={{ ...inputStyle, appearance: "none", backgroundImage: `url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%237A7A72' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")`, backgroundRepeat: "no-repeat", backgroundPosition: "right 16px center", paddingRight: 40 }} onFocus={(e) => e.target.style.borderColor = C.primary} onBlur={(e) => e.target.style.borderColor = C.border}>
             <option value="">Select a service</option>
+            <option value="washer-dryer-rental">Washer &amp; dryer rental</option>
             <option value="moving-to-nc">Moving to NC (utility activation)</option>
             <option value="leaving-nc">Leaving NC (utility disconnection)</option>
             <option value="moving-within-nc">Moving within NC (both)</option>
@@ -101,7 +102,7 @@ function ContactForm() {
 
       <div>
         <label style={labelStyle}>Message</label>
-        <textarea name="message" value={form.message} onChange={handleChange} required rows={5} style={{ ...inputStyle, resize: "vertical" }} placeholder="Tell us about your move or question..." onFocus={(e) => e.target.style.borderColor = C.primary} onBlur={(e) => e.target.style.borderColor = C.border} />
+        <textarea name="message" value={form.message} onChange={handleChange} required rows={5} style={{ ...inputStyle, resize: "vertical" }} placeholder="Tell us what you need..." onFocus={(e) => e.target.style.borderColor = C.primary} onBlur={(e) => e.target.style.borderColor = C.border} />
       </div>
 
       {error && (
@@ -192,7 +193,7 @@ export default function ContactPage() {
       <section style={{ background: C.deep, padding: "4rem 2.5rem 3rem", textAlign: "center" }}>
         <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 12, color: C.primary, letterSpacing: "0.15em", fontWeight: 500, marginBottom: 12 }}>GET IN TOUCH</div>
         <h1 style={{ fontFamily: "Georgia, serif", fontSize: 44, color: C.white, fontWeight: 400, margin: 0 }}>Contact us</h1>
-        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 16, color: "#9FE1CB", marginTop: 12, maxWidth: 500, marginLeft: "auto", marginRight: "auto", lineHeight: 1.6 }}>Whether you're planning a move or interested in partnering with us, we'd love to hear from you.</p>
+        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 16, color: "#9FE1CB", marginTop: 12, maxWidth: 500, marginLeft: "auto", marginRight: "auto", lineHeight: 1.6 }}>Whether you want a washer and dryer, are planning a move, or are interested in partnering with us, we'd love to hear from you.</p>
       </section>
       <div style={{ height: 3, background: `linear-gradient(90deg, ${C.primary}, ${C.amber})` }} />
 

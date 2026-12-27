@@ -6,9 +6,8 @@ import { C, Shield } from "./brand";
 export default function Nav({ active }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const links = [
-    { href: "/how-it-works", label: "How it works" },
-    { href: "/services", label: "Services" },
-    { href: "/washer-dryer-rental", label: "Washer & dryer rental" },
+    { href: "/", label: "Washer & dryer rental" },
+    { href: "/utilities", label: "Utility setup" },
     { href: "/faq", label: "FAQ" },
     { href: "/contact", label: "Contact" },
   ];
@@ -26,7 +25,7 @@ export default function Nav({ active }) {
         {links.map((l) => (
           <Link key={l.href} href={l.href} style={{ color: active === l.href ? C.primary : C.ink, textDecoration: "none", fontWeight: active === l.href ? 500 : 400 }}>{l.label}</Link>
         ))}
-        <Link href="/get-started" style={{ background: C.deep, color: C.white, border: "none", borderRadius: 6, padding: "10px 24px", fontFamily: "'DM Sans', sans-serif", fontSize: 14, fontWeight: 500, textDecoration: "none" }}>Get started</Link>
+        <a href="tel:+19192088575" style={{ background: C.deep, color: C.white, border: "none", borderRadius: 6, padding: "10px 24px", fontFamily: "'DM Sans', sans-serif", fontSize: 14, fontWeight: 500, textDecoration: "none" }}>Call (919) 208-8575</a>
       </div>
       <button className="nav-hamburger" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -45,7 +44,7 @@ export default function Nav({ active }) {
         {links.map((l) => (
           <Link key={l.href} href={l.href} onClick={() => setMenuOpen(false)}>{l.label}</Link>
         ))}
-        <Link href="/get-started" className="nav-mobile-cta" onClick={() => setMenuOpen(false)}>Get started</Link>
+        <a href="tel:+19192088575" className="nav-mobile-cta" onClick={() => setMenuOpen(false)}>Call (919) 208-8575</a>
       </div>
     </nav>
   );

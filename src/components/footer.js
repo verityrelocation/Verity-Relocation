@@ -19,10 +19,16 @@ export default function Footer() {
         <div className="footer-links" style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 13 }}>
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
             <span style={{ color: C.muted, fontSize: 11, letterSpacing: "0.1em", fontWeight: 500 }}>COMPANY</span>
+            <Link href="/" style={{ color: "#9FE1CB", textDecoration: "none" }}>Washer &amp; dryer rental</Link>
+            <Link href="/utilities" style={{ color: "#9FE1CB", textDecoration: "none" }}>Utility setup</Link>
+            <Link href="/contact" style={{ color: "#9FE1CB", textDecoration: "none" }}>Contact</Link>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+            <span style={{ color: C.muted, fontSize: 11, letterSpacing: "0.1em", fontWeight: 500 }}>UTILITY SETUP</span>
             <Link href="/how-it-works" style={{ color: "#9FE1CB", textDecoration: "none" }}>How it works</Link>
-            <Link href="/services" style={{ color: "#9FE1CB", textDecoration: "none" }}>Services</Link>
-            <Link href="/washer-dryer-rental" style={{ color: "#9FE1CB", textDecoration: "none" }}>Washer &amp; dryer rental</Link>
+            <Link href="/services" style={{ color: "#9FE1CB", textDecoration: "none" }}>Services &amp; pricing</Link>
             <Link href="/faq" style={{ color: "#9FE1CB", textDecoration: "none" }}>FAQ</Link>
+            <Link href="/get-started" style={{ color: "#9FE1CB", textDecoration: "none" }}>Get started</Link>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
             <span style={{ color: C.muted, fontSize: 11, letterSpacing: "0.1em", fontWeight: 500 }}>LEGAL</span>

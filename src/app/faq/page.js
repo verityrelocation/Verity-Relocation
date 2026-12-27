@@ -13,7 +13,7 @@ function PageHero() {
       <div style={{ maxWidth: 720, margin: "0 auto", textAlign: "center" }}>
         <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 12, color: C.primary, letterSpacing: "0.15em", fontWeight: 500, marginBottom: 16 }}>FAQ + TRUST</div>
         <h1 style={{ fontFamily: "Georgia, serif", fontSize: 44, color: C.white, lineHeight: 1.2, margin: "0 0 1.25rem", fontWeight: 400 }}>Questions you should ask.<br/>Answers we're proud of.</h1>
-        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 17, color: "#9FE1CB", lineHeight: 1.7, margin: 0, maxWidth: 520, marginLeft: "auto", marginRight: "auto" }}>You're trusting us with your utility accounts. Here's how we earn that trust — with transparency about security, legal compliance, and how your data is handled.</p>
+        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 17, color: "#9FE1CB", lineHeight: 1.7, margin: 0, maxWidth: 520, marginLeft: "auto", marginRight: "auto" }}>Straight answers about our washer and dryer rental and our utility setup service, including pricing, what is included, and how your information is handled.</p>
       </div>
     </section>
   );
@@ -114,7 +114,22 @@ function FAQSection() {
 
   const categories = [
     {
-      label: "General",
+      label: "Washer & dryer rental",
+      faqs: [
+        { q: "How much does it cost to rent a washer and dryer?", a: "$60 a month for the set. That covers both the washer and the dryer. If you would rather own the set, the rent to own plan is $85 a month." },
+        { q: "What is included in the monthly price?", a: "Free delivery, free installation, and free maintenance and repairs. There is no large upfront investment, just one monthly payment." },
+        { q: "Is there a security deposit?", a: "Yes. The deposit equals one month’s rent: $60 on the rental plan and $85 on the rent to own plan." },
+        { q: "Is there a minimum rental period?", a: "The $60 rental plan has a six-month minimum rental commitment." },
+        { q: "How does rent to own work?", a: "You pay $85 a month. After 12 months, a $50 buyout makes the washer and dryer yours." },
+        { q: "What happens if something breaks?", a: "We repair or replace parts that wear out, like a belt or a bearing, at no charge. Damage from misuse, like overloading the washer or not cleaning the lint trap, is the renter’s responsibility." },
+        { q: "Are the machines new?", a: "The sets are used and in good condition. We deliver them, install them, and keep them running with free repairs." },
+        { q: "Where do you deliver?", a: "We serve Raleigh, Durham, Chapel Hill, Cary, Apex, Morrisville and surrounding areas. Delivery is free." },
+        { q: "How do I sign up and pay?", a: "Call or message us for availability. We email your rental agreement to sign through DocuSign, plus a separate invoice link to pay through Stripe. Your first monthly payment is due at installation." },
+        { q: "I found you on Facebook Marketplace. Is this the same company?", a: "Yes. Washer and dryer rental is a service of Verity Relocation, a DBA of Verity Agentic Services LLC, based in Durham, North Carolina. You can reach us at (919) 208-8575." },
+      ],
+    },
+    {
+      label: "Utility setup",
       faqs: [
         { q: "What exactly does Verity do?", a: "We contact Duke Energy, Piedmont Gas, your city water department, and internet providers on your behalf to activate, disconnect, or transfer service. You sign a simple Task Authorization and we handle every call, portal submission, and scheduling confirmation. You receive WhatsApp updates at each milestone." },
         { q: "How is this different from a checklist app like Updater?", a: "Checklist apps tell you what to do. We do it. You don\u2019t make a single phone call, navigate a single portal, or wait on hold for a single minute. We execute the provider interactions end-to-end." },
@@ -308,9 +323,9 @@ export default function FAQPage() {
     <div style={{ background: C.parchment, minHeight: "100vh", fontFamily: "'DM Sans', sans-serif" }}>
       <Nav />
       <PageHero />
+      <FAQSection />
       <TrustPillars />
       <ComplianceBadges />
-      <FAQSection />
       <AttorneyCallout />
       <CTASection />
       <Footer />
