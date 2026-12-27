@@ -17,12 +17,19 @@ function ContactForm() {
     setSending(true);
     setError(false);
     try {
-      const res = await fetch("https://formspree.io/f/mpqkqkbj", {
+      // Messages are delivered by Web3Forms to andres@verityrelocation.com.
+      const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(form),
+        body: JSON.stringify({
+          access_key: "2c5da62f-7d18-4c24-8cc6-2143c8d3dc77",
+          subject: "New message from verityrelocation.com",
+          from_name: "Verity Relocation website",
+          ...form,
+        }),
       });
-      if (res.ok) {
+      const data = await res.json().catch(() => null);
+      if (res.ok && data && data.success) {
         setSubmitted(true);
       } else {
         setError(true);
@@ -106,7 +113,7 @@ function ContactForm() {
       </div>
 
       {error && (
-        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 14, color: "#c0392b", margin: 0 }}>Something went wrong. Please try again or email us directly at info@verityrelocation.com.</p>
+        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 14, color: "#c0392b", margin: 0 }}>Something went wrong. Please try again or call us at (919) 208-8575.</p>
       )}
 
       <button type="submit" disabled={sending} style={{ background: sending ? C.muted : C.deep, color: C.white, border: "none", borderRadius: 6, padding: "14px 32px", fontFamily: "'DM Sans', sans-serif", fontSize: 16, fontWeight: 500, cursor: sending ? "default" : "pointer", alignSelf: "flex-start", transition: "background 0.2s" }} onMouseEnter={(e) => { if (!sending) e.target.style.background = C.mid; }} onMouseLeave={(e) => { if (!sending) e.target.style.background = C.deep; }}>
