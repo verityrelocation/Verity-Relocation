@@ -133,8 +133,8 @@ function ContactInfo() {
         </svg>
       ),
       label: "Email",
-      value: "info@verityrelocation.com",
-      href: "mailto:info@verityrelocation.com",
+      value: "andres@verityrelocation.com",
+      href: "mailto:andres@verityrelocation.com",
     },
     {
       icon: (
