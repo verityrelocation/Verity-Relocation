@@ -385,7 +385,7 @@ export default function Privacy() {
             <br />
             Durham, North Carolina
             <br />
-            <a href="mailto:privacy@verityrelocation.com">privacy@verityrelocation.com</a>
+            <a href="mailto:andres@verityrelocation.com">andres@verityrelocation.com</a>
           </p>
 
           <p className="related">

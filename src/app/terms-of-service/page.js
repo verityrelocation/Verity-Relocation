@@ -367,7 +367,7 @@ export default function Terms() {
           <h3>16.4 30-day right to opt out</h3>
           <p>
             You may opt out of this Section 16 by sending written notice to{" "}
-            <a href="mailto:legal@verityrelocation.com">legal@verityrelocation.com</a>{" "}
+            <a href="mailto:andres@verityrelocation.com">andres@verityrelocation.com</a>{" "}
             within thirty (30) days of first accepting these Terms. Your notice must
             include your full name, the email address associated with your Verity
             account, and a clear statement that you wish to opt out of arbitration. If
@@ -422,7 +422,7 @@ export default function Terms() {
             </li>
             <li>
               <strong>Notices.</strong> Notices to Verity must be sent to{" "}
-              <a href="mailto:legal@verityrelocation.com">legal@verityrelocation.com</a>.
+              <a href="mailto:andres@verityrelocation.com">andres@verityrelocation.com</a>.
               Notices to you may be sent by email or through the Service.
             </li>
           </ul>
@@ -437,7 +437,7 @@ export default function Terms() {
             <br />
             Durham, North Carolina
             <br />
-            <a href="mailto:legal@verityrelocation.com">legal@verityrelocation.com</a>
+            <a href="mailto:andres@verityrelocation.com">andres@verityrelocation.com</a>
           </p>
 
           <p className="related">

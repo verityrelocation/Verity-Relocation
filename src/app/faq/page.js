@@ -308,7 +308,7 @@ function CTASection() {
       <div style={{ maxWidth: 600, margin: "0 auto" }}>
         <Shield size={48} color="#5DCAA5" check="#E8F5EF" />
         <h2 style={{ fontFamily: "Georgia, serif", fontSize: 32, color: C.white, margin: "1.5rem 0 1rem", fontWeight: 400 }}>Still have questions?</h2>
-        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 16, color: "#9FE1CB", lineHeight: 1.7, margin: "0 0 2rem" }}>Reach us at hello@verityrelocation.com or get started now. $199 flat fee, 24-hour revocation clause, all providers included.</p>
+        <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 16, color: "#9FE1CB", lineHeight: 1.7, margin: "0 0 2rem" }}>Reach us at andres@verityrelocation.com or get started now. $199 flat fee, 24-hour revocation clause, all providers included.</p>
         <div style={{ display: "flex", gap: 16, justifyContent: "center" }}>
           <button style={{ background: C.white, color: C.deep, border: "none", borderRadius: 6, padding: "14px 32px", fontFamily: "'DM Sans', sans-serif", fontSize: 16, fontWeight: 500, cursor: "pointer" }}>Get started</button>
           <button style={{ background: "transparent", color: C.white, border: `1px solid rgba(255,255,255,0.25)`, borderRadius: 6, padding: "14px 32px", fontFamily: "'DM Sans', sans-serif", fontSize: 16, fontWeight: 500, cursor: "pointer" }}>Contact us</button>
